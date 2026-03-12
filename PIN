@@ -1,0 +1,4 @@
+NAME                  NOTE                                      SHA256 + FILE
+Kernel Debug Kit      Kernel Debug Kit 27.3 build 26C62         776d31cfa27cc4003120b33dd43c2e3e438a5282bbc0604f450f0f5cf43fbc43  System.tar
+PCQ IPSW              UniversalMac_27.3_26C62_Restore.ipsw      4a7db30fe135832b8955753c21722894324640f6cf772a5cb7522cda31d9cb87  UniversalMac_27.3_26C62_Restore.ipsw
+Frida Gum Devkit      frida-gum-devkit 17.32.1 macos-x86_64     2ff74a282c03c18934bcb3abb24ac1ff58d75e629dd1a9e101b61d33d0f4d26e  frida-gum-devkit-17.32.1-macos-x86_64.tar.xz

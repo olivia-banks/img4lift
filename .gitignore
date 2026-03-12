@@ -1,0 +1,17 @@
+ipsw/
+kdk/
+vendor/frida-gum-devkit
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Fetched by `make vendor/frida-gum-devkit`; see img4trace/README.md.
+vendor/frida-gum-devkit/
