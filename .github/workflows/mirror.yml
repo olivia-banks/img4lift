@@ -1,0 +1,26 @@
+name: Mirror with sourcehut
+
+on:
+    schedule:
+        - cron: "0 0 * * *"
+    workflow_dispatch:
+
+permissions:
+    contents: write
+
+jobs:
+    mirror:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Clone SourceHut repository
+              run: git clone --mirror https://git.sr.ht/~oliviabanks/img4lift sourcehut-mirror
+
+            - name: Mirror to GitHub
+              working-directory: sourcehut-mirror
+              env:
+                  GH_TOKEN: ${{ github.token }}
+              run: |
+                  git push --prune \
+                    "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" \
+                    '+refs/heads/*:refs/heads/*' \
+                    '+refs/tags/*:refs/tags/*'
