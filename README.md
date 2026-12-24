@@ -1,4 +1,4 @@
-# img4lift
+# `img4lift`
 
 `libimg4lift` rehosts the original x86-64 AppleImage4 and corecrypto KDK code as a userspace static library. `img4verify` is a command-line client to run IMG4 blobs through the lifted routines. `img4trace` is a Frida Gum instrumentation client for the same library (w/ Stalker execution coverage).
 
